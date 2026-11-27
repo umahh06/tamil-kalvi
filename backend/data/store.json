@@ -1,0 +1,116 @@
+{
+  "rewards": [
+    {
+      "user_id": "default_child",
+      "total_stars": 0,
+      "total_tokens": 50,
+      "completed_levels_count": 0,
+      "badges": [],
+      "achievements": [],
+      "updated_at": "2026-10-30T15:04:20.833438",
+      "_id": "1"
+    }
+  ],
+  "users": [
+    {
+      "_id": "default_child",
+      "id": "default_child",
+      "name": "இளவேந்தன் (Ilaventhan)",
+      "avatar": "tiger",
+      "age": 7,
+      "parent_pin": null,
+      "created_at": "2026-10-30T15:28:45.478541",
+      "updated_at": "2026-10-30T15:28:45.478541"
+    },
+    {
+      "_id": "default_child",
+      "id": "default_child",
+      "name": "இளவேந்தன் (Ilaventhan)",
+      "avatar": "tiger",
+      "age": 7,
+      "parent_pin": null,
+      "created_at": "2026-10-30T15:28:46.989135",
+      "updated_at": "2026-10-30T15:28:46.989135"
+    },
+    {
+      "_id": "default_child",
+      "id": "default_child",
+      "name": "இளவேந்தன் (Ilaventhan)",
+      "avatar": "tiger",
+      "age": 7,
+      "parent_pin": null,
+      "created_at": "2026-10-30T15:29:07.844115",
+      "updated_at": "2026-10-30T15:29:07.844115"
+    },
+    {
+      "_id": "default_child",
+      "id": "default_child",
+      "name": "இளவேந்தன் (Ilaventhan)",
+      "avatar": "tiger",
+      "age": 7,
+      "parent_pin": null,
+      "created_at": "2026-10-30T15:29:08.143847",
+      "updated_at": "2026-10-30T15:29:08.143847"
+    },
+    {
+      "_id": "default_child",
+      "id": "default_child",
+      "name": "இளவேந்தன் (Ilaventhan)",
+      "avatar": "tiger",
+      "age": 7,
+      "parent_pin": null,
+      "created_at": "2026-10-30T15:29:38.259125",
+      "updated_at": "2026-10-30T15:29:38.259125"
+    },
+    {
+      "_id": "default_child",
+      "id": "default_child",
+      "name": "இளவேந்தன் (Ilaventhan)",
+      "avatar": "tiger",
+      "age": 7,
+      "parent_pin": null,
+      "created_at": "2026-10-30T15:29:38.669186",
+      "updated_at": "2026-10-30T15:29:38.669186"
+    },
+    {
+      "_id": "default_child",
+      "id": "default_child",
+      "name": "இளவேந்தன் (Ilaventhan)",
+      "avatar": "tiger",
+      "age": 7,
+      "parent_pin": null,
+      "created_at": "2026-10-30T15:31:13.653328",
+      "updated_at": "2026-10-30T15:31:13.653328"
+    },
+    {
+      "_id": "default_child",
+      "id": "default_child",
+      "name": "இளவேந்தன் (Ilaventhan)",
+      "avatar": "tiger",
+      "age": 7,
+      "parent_pin": null,
+      "created_at": "2026-10-30T15:31:14.357874",
+      "updated_at": "2026-10-30T15:31:14.357874"
+    },
+    {
+      "_id": "default_child",
+      "id": "default_child",
+      "name": "இளவேந்தன் (Ilaventhan)",
+      "avatar": "tiger",
+      "age": 7,
+      "parent_pin": null,
+      "created_at": "2026-10-30T17:26:29.439773",
+      "updated_at": "2026-10-30T17:26:29.439773"
+    },
+    {
+      "_id": "default_child",
+      "id": "default_child",
+      "name": "இளவேந்தன் (Ilaventhan)",
+      "avatar": "tiger",
+      "age": 7,
+      "parent_pin": null,
+      "created_at": "2026-10-30T17:26:29.673240",
+      "updated_at": "2026-10-30T17:26:29.673240"
+    }
+  ]
+}

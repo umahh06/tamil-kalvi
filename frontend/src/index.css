@@ -1,0 +1,90 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --brand-navy: #1E3A8A;
+    --brand-gold: #F59E0B;
+    --brand-bg: #F8FAFC;
+    --brand-card: #FFFFFF;
+  }
+  
+  body {
+    background-color: #F8FAFC;
+    color: #0F172A;
+    font-family: 'Inter', 'Poppins', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+
+  /* Accessible focus indicators */
+  :focus-visible {
+    outline: 3px solid #F59E0B;
+    outline-offset: 2px;
+  }
+}
+
+/* Subtle Kolam line pattern background utility */
+.bg-kolam-pattern {
+  background-image: radial-gradient(rgba(30, 58, 138, 0.08) 1.5px, transparent 1.5px);
+  background-size: 24px 24px;
+}
+
+.dark .bg-kolam-pattern {
+  background-image: radial-gradient(rgba(245, 158, 11, 0.08) 1.5px, transparent 1.5px);
+}
+
+/* Subtle traditional temple-border divider */
+.temple-border-divider {
+  height: 6px;
+  background-image: repeating-linear-gradient(
+    45deg,
+    #F59E0B 0,
+    #F59E0B 8px,
+    transparent 8px,
+    transparent 16px,
+    #1E3A8A 16px,
+    #1E3A8A 24px,
+    transparent 24px,
+    transparent 32px
+  );
+  opacity: 0.85;
+}
+
+/* Big Letter Display (120px+) */
+.tamil-big-display {
+  font-family: 'Noto Sans Tamil', sans-serif;
+  font-size: clamp(80px, 15vw, 140px);
+  line-height: 1.1;
+  font-weight: 800;
+  text-shadow: 0 4px 12px rgba(109, 40, 217, 0.15);
+}
+
+/* Sound wave animation for mic */
+@keyframes pulse-ring {
+  0% {
+    transform: scale(0.95);
+    box-shadow: 0 0 0 0 rgba(245, 158, 11, 0.7);
+  }
+  70% {
+    transform: scale(1.05);
+    box-shadow: 0 0 0 16px rgba(245, 158, 11, 0);
+  }
+  100% {
+    transform: scale(0.95);
+    box-shadow: 0 0 0 0 rgba(245, 158, 11, 0);
+  }
+}
+
+.mic-recording-pulse {
+  animation: pulse-ring 1.8s cubic-bezier(0.45, 0, 0.55, 1) infinite;
+}
+
+/* Reduced motion preference */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
